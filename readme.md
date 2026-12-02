@@ -4,7 +4,7 @@
 
 <a href="https://github.com/monzonyanis65"><img src="https://readme-typing-svg.demolab.com/?lines=Ingeniera+en+Inform%C3%A1tica;Fullstack+Developer;React+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL&font=Fira+Code&width=460&height=45&color=79C0FF&vCenter=true&pause=1000&size=22" alt="typing intro" /></a>
 
-🎓 Cursando Maestría en Informática (UNET) • 🌱 English level A1<br/>
+🎓 Cursando Maestría en Informática (UNET) • 🌱 English level A2<br/>
 📫 <b>yanismonzon65@gmail.com</b>
 
 <br clear="right"/>
